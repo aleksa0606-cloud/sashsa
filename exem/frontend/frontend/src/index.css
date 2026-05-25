@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-zinc-50 text-zinc-900 antialiased;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  ::selection {
+    @apply bg-zinc-900 text-white;
+  }
+}
+
+@layer components {
+  .page-shell {
+    @apply min-h-screen bg-zinc-50 text-zinc-900;
+  }
+
+  .container-app {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-card {
+    @apply bg-white border border-zinc-200 rounded-2xl shadow-sm;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-xl bg-zinc-900 px-5 py-2.5 text-sm font-medium text-white transition hover:bg-zinc-800 active:scale-[0.99] disabled:opacity-60 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded-xl bg-white px-5 py-2.5 text-sm font-medium text-zinc-900 border border-zinc-300 transition hover:bg-zinc-50 active:scale-[0.99];
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center rounded-xl border border-zinc-300 bg-white px-5 py-2.5 text-sm font-medium text-zinc-700 transition hover:bg-zinc-50;
+  }
+
+  .input-field {
+    @apply w-full rounded-xl border border-zinc-300 bg-white px-4 py-2.5 text-sm text-zinc-900 placeholder:text-zinc-400 outline-none transition focus:border-zinc-900 focus:ring-2 focus:ring-zinc-900/10;
+  }
+
+  .label-field {
+    @apply block text-sm font-medium text-zinc-700 mb-1.5;
+  }
+
+  .title-main {
+    @apply text-3xl md:text-5xl font-semibold tracking-tight text-zinc-950;
+  }
+
+  .title-section {
+    @apply text-2xl md:text-3xl font-semibold tracking-tight text-zinc-950;
+  }
+
+  .muted-text {
+    @apply text-zinc-500;
+  }
+
+  .card {
+    @apply bg-white rounded-2xl border border-zinc-200 shadow-sm p-6;
+  }
+}
